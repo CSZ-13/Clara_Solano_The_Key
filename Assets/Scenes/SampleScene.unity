@@ -5619,6 +5619,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2808208504330728355, guid: 03fa305341052064c85e11ce7a9d1ee6, type: 3}
+      propertyPath: gameM
+      value: 
+      objectReference: {fileID: 1083455374}
+    - target: {fileID: 2808208504330728355, guid: 03fa305341052064c85e11ce7a9d1ee6, type: 3}
       propertyPath: scoreText
       value: 
       objectReference: {fileID: 190460641}

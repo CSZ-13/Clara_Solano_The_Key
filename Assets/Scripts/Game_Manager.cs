@@ -9,9 +9,12 @@ public class Game_Manager : MonoBehaviour
         coinsCollected++;
     }
 
-    private 
-    
+    private void colors()
+        {
         //hijos.imagen.color=Color.white;
         //hijos.imagen.alpha = 1;
+        }
+    
+        
     
 }
