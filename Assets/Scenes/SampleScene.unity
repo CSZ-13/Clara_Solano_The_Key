@@ -375,6 +375,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   coinsCollected: 0
+  coinsCounter: {fileID: 0}
 --- !u!1 &129088653
 GameObject:
   m_ObjectHideFlags: 0
@@ -1333,7 +1334,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &397545021
 MonoBehaviour:
@@ -1529,7 +1530,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &431749381
 MonoBehaviour:
@@ -2165,7 +2166,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &864118760
 MonoBehaviour:
@@ -2434,7 +2435,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &949573360
 MonoBehaviour:
@@ -2807,6 +2808,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   coinsCollected: 0
+  coinsCounter: {fileID: 121367422}
 --- !u!4 &1083455375
 Transform:
   m_ObjectHideFlags: 0
@@ -2971,7 +2973,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1132802300
 MonoBehaviour:
@@ -3200,7 +3202,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1255831959
 MonoBehaviour:
@@ -3540,6 +3542,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   coinsCollected: 0
+  coinsCounter: {fileID: 0}
 --- !u!4 &1317768333 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8707056477401746030, guid: b691e15d2bc0d1e46b7a7ad095f415ea, type: 3}
@@ -3580,7 +3583,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1391571945
 MonoBehaviour:
@@ -3891,7 +3894,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1519058896
 MonoBehaviour:
@@ -3966,7 +3969,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1573839220
 MonoBehaviour:
@@ -4041,7 +4044,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1602765562
 MonoBehaviour:
@@ -4345,7 +4348,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1764604542
 MonoBehaviour:
@@ -5245,7 +5248,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1978137868
 MonoBehaviour:
@@ -5433,7 +5436,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2072233533
 MonoBehaviour:
@@ -5508,7 +5511,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 51.5303, y: 51.5303}
+  m_SizeDelta: {x: 78.2198, y: 28.7195}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2082611171
 MonoBehaviour:
